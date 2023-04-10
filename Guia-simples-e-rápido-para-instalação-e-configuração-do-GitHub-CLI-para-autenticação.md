@@ -68,7 +68,3 @@ Se não tiver nenhuma chave pode criar na hora, pode colocar uma palavra-passe (
 ![](https://cdn.discordapp.com/attachments/1092941584091316244/1092956316479258755/image.png)
 #### No final deverá aparecer a seguinte mensagem:<br>
 ![](https://cdn.discordapp.com/attachments/1092941584091316244/1092956224116494416/image.png)
-
----
-
-### Caso fique alguma d&uacute;vida, deixe um coment&aacute;rio em baixo
