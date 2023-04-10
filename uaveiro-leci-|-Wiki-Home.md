@@ -1,5 +1,4 @@
-# uaveiro-leci Wiki
-## Welcome to the uaveiro-leci wiki!
+# Welcome to the uaveiro-leci wiki!
 Just a few pages with some guides and stuff.
 
 ## Available pages:
